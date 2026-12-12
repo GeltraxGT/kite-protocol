@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Kite Protocol CLI (simulation only).
+
+Usage:
+    bin/kite demo [--scenario NAME] [--seed N] [--ticks N]
+    bin/kite bench [--seeds N ...] [--ticks N] [--out PATH]
+
+Exit codes:
+    0  success
+    2  core simulation absent (kite.sim not importable) -- nothing faked
+    1  usage error or any other failure
+"""
+
+import importlib.util
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+USAGE = __doc__.strip()
+
+
+def _load_bench():
+    spec = importlib.util.spec_from_file_location(
+        "kite_bench", ROOT / "bench" / "bench.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def _parse_opts(args, allowed):
+    """Parse --key value / --key v1 v2 ... options; raise ValueError."""
+    opts = {}
+    i = 0
+    while i < len(args):
+        key = args[i]
+        if key not in allowed:
+            raise ValueError("unknown option %r" % key)
+        values = []
+        i += 1
+        while i < len(args) and not args[i].startswith("--"):
+            values.append(args[i])
+            i += 1
+        if not values:
+            raise ValueError("option %s needs a value" % key)
+        opts[key] = values
+    return opts
+
+
+def demo(args):
+    try:
+        opts = _parse_opts(args, {"--scenario", "--seed", "--ticks"})
+        scenario = opts.get("--scenario", ["shifting"])[0]
+        seed = int(opts.get("--seed", ["1"])[0])
+        ticks = int(opts.get("--ticks", ["200"])[0])
+    except ValueError as exc:
+        print("kite demo: %s\n\n%s" % (exc, USAGE), file=sys.stderr)
+        return 1
+    try:
+        from kite.sim import run_scenario
+    except ImportError as exc:
+        print("kite demo: core simulation absent (kite.sim not importable: "
+              "%s); nothing to demo yet" % exc, file=sys.stderr)
+        return 2
+    try:
+        result = run_scenario(scenario, seed=seed, ticks=ticks)
+    except ValueError as exc:
+        print("kite demo: %s" % exc, file=sys.stderr)
+        return 1
+    except Exception as exc:
+        print("kite demo: error: %s" % exc, file=sys.stderr)
+        return 1
+    print("Kite Protocol demo (seeded simulation, not a real deployment)")
+    print("scenario=%s seed=%d ticks=%d" % (scenario, seed, ticks))
+    bench = _load_bench()
+    policies = bench._policy_metrics(result)
+    if policies:
+        for policy in sorted(policies):
+            metrics = policies[policy]
+            fields = []
+            for canonical, aliases in bench.METRIC_ALIASES.items():
+                for alias in aliases:
+                    if alias in metrics:
+                        fields.append("%s=%s" % (canonical, metrics[alias]))
+                        break
+            print("  %-14s %s" % (policy, " ".join(fields)))
+    else:
+        print("  %r" % (result,))
+    return 0
+
+
+def bench_cmd(args):
+    return _load_bench().main(args)
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv[0] in ("-h", "--help", "help"):
+        print(USAGE, file=sys.stderr if not argv else sys.stdout)
+        return 1 if not argv else 0
+    command, rest = argv[0], argv[1:]
+    if command == "demo":
+        return demo(rest)
+    if command == "bench":
+        return bench_cmd(rest)
+    print("kite: unknown command %r\n\n%s" % (command, USAGE), file=sys.stderr)
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
