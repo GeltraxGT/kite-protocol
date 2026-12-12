@@ -1,0 +1,2210 @@
+{
+  "note": "Seeded simulation results from kite.sim.run_scenario; latency is a tension-based proxy, not milliseconds.",
+  "scenarios": {
+    "calm": {
+      "aggregate": {
+        "fixed": {
+          "cost": 32.0,
+          "coverage": 0.9628251999999999,
+          "crashes": 0.0,
+          "latency": 20.30485
+        },
+        "kite": {
+          "cost": 35.836629,
+          "coverage": 0.1191248,
+          "crashes": 0.4,
+          "latency": 72.0976796
+        },
+        "kite_no_tail": {
+          "cost": 21.827776,
+          "coverage": 0.1240436,
+          "crashes": 0.8,
+          "latency": 71.773306
+        }
+      },
+      "runs": [
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.961469,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    17.6873,
+                    31.9487
+                  ],
+                  [
+                    80.2755,
+                    20.1014
+                  ],
+                  [
+                    24.9087,
+                    73.9898
+                  ],
+                  [
+                    78.0319,
+                    80.7745
+                  ]
+                ],
+                "mean_latency_proxy": 20.388937,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 32.652544,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 16.652544
+                },
+                "coverage": 0.131906,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    24.348,
+                    26.557
+                  ],
+                  [
+                    76.6248,
+                    24.5023
+                  ],
+                  [
+                    26.6403,
+                    75.4757
+                  ],
+                  [
+                    76.1886,
+                    76.2277
+                  ]
+                ],
+                "mean_latency_proxy": 71.219098,
+                "mean_tension": 0.536235
+              },
+              "kite_no_tail": {
+                "cost": 26.128279,
+                "cost_breakdown": {
+                  "relaunch": 10.0,
+                  "tail": 0.0,
+                  "upkeep": 16.128279
+                },
+                "coverage": 0.13575,
+                "crashes": 2,
+                "downtime_ticks": 24,
+                "final_positions": [
+                  [
+                    24.2557,
+                    26.8488
+                  ],
+                  [
+                    76.9381,
+                    24.4272
+                  ],
+                  [
+                    26.9597,
+                    75.5752
+                  ],
+                  [
+                    76.4264,
+                    76.4651
+                  ]
+                ],
+                "mean_latency_proxy": 70.965766,
+                "mean_tension": 0.535758
+              }
+            },
+            "scenario": "calm",
+            "seed": 1,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 1
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.964594,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    34.1207,
+                    33.9565
+                  ],
+                  [
+                    66.131,
+                    16.6974
+                  ],
+                  [
+                    31.71,
+                    79.7194
+                  ],
+                  [
+                    78.3946,
+                    71.1627
+                  ]
+                ],
+                "mean_latency_proxy": 20.195188,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 44.58003,
+                "cost_breakdown": {
+                  "relaunch": 10.0,
+                  "tail": 15.52,
+                  "upkeep": 19.06003
+                },
+                "coverage": 0.101594,
+                "crashes": 2,
+                "downtime_ticks": 24,
+                "final_positions": [
+                  [
+                    26.2447,
+                    26.1712
+                  ],
+                  [
+                    73.8763,
+                    23.7819
+                  ],
+                  [
+                    26.3705,
+                    76.0217
+                  ],
+                  [
+                    76.6274,
+                    74.5111
+                  ]
+                ],
+                "mean_latency_proxy": 73.295715,
+                "mean_tension": 0.592428
+              },
+              "kite_no_tail": {
+                "cost": 29.06003,
+                "cost_breakdown": {
+                  "relaunch": 10.0,
+                  "tail": 0.0,
+                  "upkeep": 19.06003
+                },
+                "coverage": 0.10675,
+                "crashes": 2,
+                "downtime_ticks": 24,
+                "final_positions": [
+                  [
+                    26.4927,
+                    26.3982
+                  ],
+                  [
+                    73.7053,
+                    23.5881
+                  ],
+                  [
+                    26.641,
+                    76.2219
+                  ],
+                  [
+                    76.941,
+                    74.4367
+                  ]
+                ],
+                "mean_latency_proxy": 72.956233,
+                "mean_tension": 0.592428
+              }
+            },
+            "scenario": "calm",
+            "seed": 2,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 2
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.960438,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    19.7593,
+                    25.8846
+                  ],
+                  [
+                    72.3991,
+                    27.0784
+                  ],
+                  [
+                    27.5144,
+                    66.3106
+                  ],
+                  [
+                    65.2634,
+                    81.7494
+                  ]
+                ],
+                "mean_latency_proxy": 20.452875,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 32.756463,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 16.756463
+                },
+                "coverage": 0.128625,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    24.1019,
+                    26.424
+                  ],
+                  [
+                    75.116,
+                    26.6945
+                  ],
+                  [
+                    26.1628,
+                    73.7778
+                  ],
+                  [
+                    74.069,
+                    76.4021
+                  ]
+                ],
+                "mean_latency_proxy": 71.428024,
+                "mean_tension": 0.538184
+              },
+              "kite_no_tail": {
+                "cost": 16.756463,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 16.756463
+                },
+                "coverage": 0.132812,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    23.9525,
+                    26.6819
+                  ],
+                  [
+                    75.1562,
+                    27.0136
+                  ],
+                  [
+                    26.3909,
+                    73.5765
+                  ],
+                  [
+                    73.9285,
+                    76.6658
+                  ]
+                ],
+                "mean_latency_proxy": 71.150144,
+                "mean_tension": 0.538184
+              }
+            },
+            "scenario": "calm",
+            "seed": 3,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 3
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.963187,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    19.721,
+                    17.0633
+                  ],
+                  [
+                    72.9212,
+                    18.0994
+                  ],
+                  [
+                    16.3303,
+                    73.0318
+                  ],
+                  [
+                    83.3591,
+                    81.009
+                  ]
+                ],
+                "mean_latency_proxy": 20.282375,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 33.815291,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 17.815291
+                },
+                "coverage": 0.126562,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    24.4692,
+                    23.4253
+                  ],
+                  [
+                    75.2284,
+                    23.3448
+                  ],
+                  [
+                    23.3416,
+                    74.9199
+                  ],
+                  [
+                    76.3924,
+                    75.9915
+                  ]
+                ],
+                "mean_latency_proxy": 71.600958,
+                "mean_tension": 0.558037
+              },
+              "kite_no_tail": {
+                "cost": 17.815291,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 17.815291
+                },
+                "coverage": 0.13125,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    24.3976,
+                    23.1696
+                  ],
+                  [
+                    75.2847,
+                    23.0709
+                  ],
+                  [
+                    23.0782,
+                    74.9181
+                  ],
+                  [
+                    76.6669,
+                    76.1863
+                  ]
+                ],
+                "mean_latency_proxy": 71.291403,
+                "mean_tension": 0.558037
+              }
+            },
+            "scenario": "calm",
+            "seed": 4,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 4
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.964438,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    27.458,
+                    29.8357
+                  ],
+                  [
+                    80.9039,
+                    33.849
+                  ],
+                  [
+                    29.798,
+                    83.4465
+                  ],
+                  [
+                    65.5801,
+                    74.3125
+                  ]
+                ],
+                "mean_latency_proxy": 20.204875,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 35.378817,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 19.378817
+                },
+                "coverage": 0.106937,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    26.0639,
+                    26.3363
+                  ],
+                  [
+                    76.073,
+                    26.3292
+                  ],
+                  [
+                    26.123,
+                    76.2875
+                  ],
+                  [
+                    73.3913,
+                    75.4312
+                  ]
+                ],
+                "mean_latency_proxy": 72.944603,
+                "mean_tension": 0.587353
+              },
+              "kite_no_tail": {
+                "cost": 19.378817,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 19.378817
+                },
+                "coverage": 0.113656,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    26.2791,
+                    26.593
+                  ],
+                  [
+                    76.2901,
+                    26.5844
+                  ],
+                  [
+                    26.3493,
+                    76.5351
+                  ],
+                  [
+                    73.1343,
+                    75.5194
+                  ]
+                ],
+                "mean_latency_proxy": 72.502984,
+                "mean_tension": 0.587353
+              }
+            },
+            "scenario": "calm",
+            "seed": 5,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 5
+        }
+      ]
+    },
+    "gusty": {
+      "aggregate": {
+        "fixed": {
+          "cost": 32.0,
+          "coverage": 0.30970620000000004,
+          "crashes": 0.0,
+          "latency": 60.7982126
+        },
+        "kite": {
+          "cost": 63.6823884,
+          "coverage": 0.8283252000000001,
+          "crashes": 5.2,
+          "latency": 32.4162532
+        },
+        "kite_no_tail": {
+          "cost": 72.8804804,
+          "coverage": 0.7511064,
+          "crashes": 11.0,
+          "latency": 36.8085216
+        }
+      },
+      "runs": [
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.2825,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    17.6873,
+                    31.9487
+                  ],
+                  [
+                    80.2755,
+                    20.1014
+                  ],
+                  [
+                    24.9087,
+                    73.9898
+                  ],
+                  [
+                    78.0319,
+                    80.7745
+                  ]
+                ],
+                "mean_latency_proxy": 62.485,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 76.899157,
+                "cost_breakdown": {
+                  "relaunch": 40.0,
+                  "tail": 14.08,
+                  "upkeep": 22.819157
+                },
+                "coverage": 0.808438,
+                "crashes": 8,
+                "downtime_ticks": 96,
+                "final_positions": [
+                  [
+                    40.8538,
+                    48.0793
+                  ],
+                  [
+                    92.1759,
+                    47.1131
+                  ],
+                  [
+                    48.1194,
+                    90.7954
+                  ],
+                  [
+                    90.2276,
+                    90.3193
+                  ]
+                ],
+                "mean_latency_proxy": 33.752355,
+                "mean_tension": 1.21268
+              },
+              "kite_no_tail": {
+                "cost": 76.520023,
+                "cost_breakdown": {
+                  "relaunch": 55.0,
+                  "tail": 0.0,
+                  "upkeep": 21.520023
+                },
+                "coverage": 0.761469,
+                "crashes": 11,
+                "downtime_ticks": 132,
+                "final_positions": [
+                  [
+                    40.8149,
+                    48.106
+                  ],
+                  [
+                    92.0351,
+                    47.2217
+                  ],
+                  [
+                    49.2907,
+                    91.9152
+                  ],
+                  [
+                    95.7919,
+                    96.0679
+                  ]
+                ],
+                "mean_latency_proxy": 36.335974,
+                "mean_tension": 1.206825
+              }
+            },
+            "scenario": "gusty",
+            "seed": 1,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 1
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.324156,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    34.1207,
+                    33.9565
+                  ],
+                  [
+                    66.131,
+                    16.6974
+                  ],
+                  [
+                    31.71,
+                    79.7194
+                  ],
+                  [
+                    78.3946,
+                    71.1627
+                  ]
+                ],
+                "mean_latency_proxy": 59.902313,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 72.568857,
+                "cost_breakdown": {
+                  "relaunch": 35.0,
+                  "tail": 14.32,
+                  "upkeep": 23.248857
+                },
+                "coverage": 0.746156,
+                "crashes": 7,
+                "downtime_ticks": 84,
+                "final_positions": [
+                  [
+                    46.698,
+                    46.9534
+                  ],
+                  [
+                    95.2916,
+                    48.2559
+                  ],
+                  [
+                    51.549,
+                    90.7271
+                  ],
+                  [
+                    95.0764,
+                    95.2285
+                  ]
+                ],
+                "mean_latency_proxy": 37.113692,
+                "mean_tension": 1.191445
+              },
+              "kite_no_tail": {
+                "cost": 58.531184,
+                "cost_breakdown": {
+                  "relaunch": 35.0,
+                  "tail": 0.0,
+                  "upkeep": 23.531184
+                },
+                "coverage": 0.745219,
+                "crashes": 7,
+                "downtime_ticks": 84,
+                "final_positions": [
+                  [
+                    46.6914,
+                    47.415
+                  ],
+                  [
+                    95.3537,
+                    48.6368
+                  ],
+                  [
+                    49.6926,
+                    90.1892
+                  ],
+                  [
+                    95.8053,
+                    96.0547
+                  ]
+                ],
+                "mean_latency_proxy": 37.227261,
+                "mean_tension": 1.199506
+              }
+            },
+            "scenario": "gusty",
+            "seed": 2,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 2
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.339656,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    19.7593,
+                    25.8846
+                  ],
+                  [
+                    72.3991,
+                    27.0784
+                  ],
+                  [
+                    27.5144,
+                    66.3106
+                  ],
+                  [
+                    65.2634,
+                    81.7494
+                  ]
+                ],
+                "mean_latency_proxy": 58.941312,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 46.248484,
+                "cost_breakdown": {
+                  "relaunch": 5.0,
+                  "tail": 15.76,
+                  "upkeep": 25.488484
+                },
+                "coverage": 0.903813,
+                "crashes": 1,
+                "downtime_ticks": 12,
+                "final_positions": [
+                  [
+                    45.0808,
+                    47.7406
+                  ],
+                  [
+                    91.7544,
+                    50.9234
+                  ],
+                  [
+                    48.574,
+                    90.7725
+                  ],
+                  [
+                    96.0539,
+                    96.1103
+                  ]
+                ],
+                "mean_latency_proxy": 27.966454,
+                "mean_tension": 1.177529
+              },
+              "kite_no_tail": {
+                "cost": 72.45314,
+                "cost_breakdown": {
+                  "relaunch": 50.0,
+                  "tail": 0.0,
+                  "upkeep": 22.45314
+                },
+                "coverage": 0.778813,
+                "crashes": 10,
+                "downtime_ticks": 120,
+                "final_positions": [
+                  [
+                    45.5073,
+                    48.5055
+                  ],
+                  [
+                    90.9913,
+                    49.902
+                  ],
+                  [
+                    48.648,
+                    91.2263
+                  ],
+                  [
+                    96.2089,
+                    96.4138
+                  ]
+                ],
+                "mean_latency_proxy": 35.190964,
+                "mean_tension": 1.190534
+              }
+            },
+            "scenario": "gusty",
+            "seed": 3,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 3
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.280313,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    19.721,
+                    17.0633
+                  ],
+                  [
+                    72.9212,
+                    18.0994
+                  ],
+                  [
+                    16.3303,
+                    73.0318
+                  ],
+                  [
+                    83.3591,
+                    81.009
+                  ]
+                ],
+                "mean_latency_proxy": 62.620625,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 58.338931,
+                "cost_breakdown": {
+                  "relaunch": 20.0,
+                  "tail": 15.02,
+                  "upkeep": 23.318931
+                },
+                "coverage": 0.895625,
+                "crashes": 5,
+                "downtime_ticks": 49,
+                "final_positions": [
+                  [
+                    43.5277,
+                    43.8065
+                  ],
+                  [
+                    92.786,
+                    46.6254
+                  ],
+                  [
+                    44.4333,
+                    92.8692
+                  ],
+                  [
+                    93.1586,
+                    93.3125
+                  ]
+                ],
+                "mean_latency_proxy": 28.050653,
+                "mean_tension": 1.144397
+              },
+              "kite_no_tail": {
+                "cost": 62.004868,
+                "cost_breakdown": {
+                  "relaunch": 40.0,
+                  "tail": 0.0,
+                  "upkeep": 22.004868
+                },
+                "coverage": 0.830625,
+                "crashes": 9,
+                "downtime_ticks": 97,
+                "final_positions": [
+                  [
+                    43.3507,
+                    43.9793
+                  ],
+                  [
+                    91.5581,
+                    45.5619
+                  ],
+                  [
+                    46.2887,
+                    94.7826
+                  ],
+                  [
+                    94.6218,
+                    94.9746
+                  ]
+                ],
+                "mean_latency_proxy": 31.828797,
+                "mean_tension": 1.146795
+              }
+            },
+            "scenario": "gusty",
+            "seed": 4,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 4
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.321906,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    27.458,
+                    29.8357
+                  ],
+                  [
+                    80.9039,
+                    33.849
+                  ],
+                  [
+                    29.798,
+                    83.4465
+                  ],
+                  [
+                    65.5801,
+                    74.3125
+                  ]
+                ],
+                "mean_latency_proxy": 60.041813,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 64.356513,
+                "cost_breakdown": {
+                  "relaunch": 25.0,
+                  "tail": 14.8,
+                  "upkeep": 24.556513
+                },
+                "coverage": 0.787594,
+                "crashes": 5,
+                "downtime_ticks": 60,
+                "final_positions": [
+                  [
+                    46.0881,
+                    46.9631
+                  ],
+                  [
+                    89.2093,
+                    50.9664
+                  ],
+                  [
+                    51.3634,
+                    91.0344
+                  ],
+                  [
+                    96.8186,
+                    96.8318
+                  ]
+                ],
+                "mean_latency_proxy": 35.198112,
+                "mean_tension": 1.237121
+              },
+              "kite_no_tail": {
+                "cost": 94.893187,
+                "cost_breakdown": {
+                  "relaunch": 75.0,
+                  "tail": 0.0,
+                  "upkeep": 19.893187
+                },
+                "coverage": 0.639406,
+                "crashes": 18,
+                "downtime_ticks": 198,
+                "final_positions": [
+                  [
+                    44.2355,
+                    45.3469
+                  ],
+                  [
+                    89.8413,
+                    50.6104
+                  ],
+                  [
+                    50.136,
+                    90.6314
+                  ],
+                  [
+                    94.6869,
+                    94.9105
+                  ]
+                ],
+                "mean_latency_proxy": 43.459612,
+                "mean_tension": 1.234539
+              }
+            },
+            "scenario": "gusty",
+            "seed": 5,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 5
+        }
+      ]
+    },
+    "shifting": {
+      "aggregate": {
+        "fixed": {
+          "cost": 32.0,
+          "coverage": 0.2629064,
+          "crashes": 0.0,
+          "latency": 63.699812599999994
+        },
+        "kite": {
+          "cost": 41.946175,
+          "coverage": 0.7005314,
+          "crashes": 0.8,
+          "latency": 38.7833682
+        },
+        "kite_no_tail": {
+          "cost": 33.6264672,
+          "coverage": 0.6852126000000001,
+          "crashes": 2.4,
+          "latency": 39.690329
+        }
+      },
+      "runs": [
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.219906,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    17.6873,
+                    31.9487
+                  ],
+                  [
+                    80.2755,
+                    20.1014
+                  ],
+                  [
+                    24.9087,
+                    73.9898
+                  ],
+                  [
+                    78.0319,
+                    80.7745
+                  ]
+                ],
+                "mean_latency_proxy": 66.365813,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 43.240185,
+                "cost_breakdown": {
+                  "relaunch": 5.0,
+                  "tail": 15.76,
+                  "upkeep": 22.480185
+                },
+                "coverage": 0.735125,
+                "crashes": 1,
+                "downtime_ticks": 12,
+                "final_positions": [
+                  [
+                    34.8574,
+                    45.7356
+                  ],
+                  [
+                    85.3629,
+                    47.0375
+                  ],
+                  [
+                    43.2112,
+                    87.5679
+                  ],
+                  [
+                    91.4352,
+                    91.9535
+                  ]
+                ],
+                "mean_latency_proxy": 36.743661,
+                "mean_tension": 1.085778
+              },
+              "kite_no_tail": {
+                "cost": 36.834342,
+                "cost_breakdown": {
+                  "relaunch": 15.0,
+                  "tail": 0.0,
+                  "upkeep": 21.834342
+                },
+                "coverage": 0.715781,
+                "crashes": 3,
+                "downtime_ticks": 36,
+                "final_positions": [
+                  [
+                    34.4941,
+                    45.9045
+                  ],
+                  [
+                    84.4725,
+                    46.1781
+                  ],
+                  [
+                    42.777,
+                    88.1748
+                  ],
+                  [
+                    91.953,
+                    93.1007
+                  ]
+                ],
+                "mean_latency_proxy": 37.897379,
+                "mean_tension": 1.086598
+              }
+            },
+            "scenario": "shifting",
+            "seed": 1,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 1
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.266313,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    34.1207,
+                    33.9565
+                  ],
+                  [
+                    66.131,
+                    16.6974
+                  ],
+                  [
+                    31.71,
+                    79.7194
+                  ],
+                  [
+                    78.3946,
+                    71.1627
+                  ]
+                ],
+                "mean_latency_proxy": 63.488625,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 51.811561,
+                "cost_breakdown": {
+                  "relaunch": 15.0,
+                  "tail": 15.28,
+                  "upkeep": 21.531561
+                },
+                "coverage": 0.624063,
+                "crashes": 3,
+                "downtime_ticks": 36,
+                "final_positions": [
+                  [
+                    38.0785,
+                    44.1623
+                  ],
+                  [
+                    85.6347,
+                    47.0626
+                  ],
+                  [
+                    45.1409,
+                    87.0142
+                  ],
+                  [
+                    90.6076,
+                    91.1109
+                  ]
+                ],
+                "mean_latency_proxy": 43.311424,
+                "mean_tension": 1.091293
+              },
+              "kite_no_tail": {
+                "cost": 36.531561,
+                "cost_breakdown": {
+                  "relaunch": 15.0,
+                  "tail": 0.0,
+                  "upkeep": 21.531561
+                },
+                "coverage": 0.625656,
+                "crashes": 3,
+                "downtime_ticks": 36,
+                "final_positions": [
+                  [
+                    37.5092,
+                    44.5386
+                  ],
+                  [
+                    85.3369,
+                    47.543
+                  ],
+                  [
+                    44.9094,
+                    87.9717
+                  ],
+                  [
+                    90.2877,
+                    91.4147
+                  ]
+                ],
+                "mean_latency_proxy": 43.218737,
+                "mean_tension": 1.091293
+              }
+            },
+            "scenario": "shifting",
+            "seed": 2,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 2
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.321,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    19.7593,
+                    25.8846
+                  ],
+                  [
+                    72.3991,
+                    27.0784
+                  ],
+                  [
+                    27.5144,
+                    66.3106
+                  ],
+                  [
+                    65.2634,
+                    81.7494
+                  ]
+                ],
+                "mean_latency_proxy": 60.098,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 38.261893,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 22.261893
+                },
+                "coverage": 0.711719,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    36.6894,
+                    45.3021
+                  ],
+                  [
+                    83.8358,
+                    47.0482
+                  ],
+                  [
+                    44.7459,
+                    87.6039
+                  ],
+                  [
+                    90.4807,
+                    90.9848
+                  ]
+                ],
+                "mean_latency_proxy": 38.165932,
+                "mean_tension": 1.091331
+              },
+              "kite_no_tail": {
+                "cost": 31.641561,
+                "cost_breakdown": {
+                  "relaunch": 10.0,
+                  "tail": 0.0,
+                  "upkeep": 21.641561
+                },
+                "coverage": 0.681344,
+                "crashes": 2,
+                "downtime_ticks": 24,
+                "final_positions": [
+                  [
+                    36.3551,
+                    45.8447
+                  ],
+                  [
+                    83.8681,
+                    48.1603
+                  ],
+                  [
+                    44.511,
+                    88.5228
+                  ],
+                  [
+                    90.877,
+                    91.9163
+                  ]
+                ],
+                "mean_latency_proxy": 39.940011,
+                "mean_tension": 1.092803
+              }
+            },
+            "scenario": "shifting",
+            "seed": 3,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 3
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.21575,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    19.721,
+                    17.0633
+                  ],
+                  [
+                    72.9212,
+                    18.0994
+                  ],
+                  [
+                    16.3303,
+                    73.0318
+                  ],
+                  [
+                    83.3591,
+                    81.009
+                  ]
+                ],
+                "mean_latency_proxy": 66.6235,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 37.889418,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 21.889418
+                },
+                "coverage": 0.7765,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    37.981,
+                    44.6071
+                  ],
+                  [
+                    84.3353,
+                    45.0883
+                  ],
+                  [
+                    43.1313,
+                    89.5565
+                  ],
+                  [
+                    90.43,
+                    90.9669
+                  ]
+                ],
+                "mean_latency_proxy": 34.209916,
+                "mean_tension": 1.076968
+              },
+              "kite_no_tail": {
+                "cost": 31.18054,
+                "cost_breakdown": {
+                  "relaunch": 10.0,
+                  "tail": 0.0,
+                  "upkeep": 21.18054
+                },
+                "coverage": 0.762813,
+                "crashes": 2,
+                "downtime_ticks": 24,
+                "final_positions": [
+                  [
+                    37.6192,
+                    45.2112
+                  ],
+                  [
+                    84.3779,
+                    46.2201
+                  ],
+                  [
+                    43.9256,
+                    91.0144
+                  ],
+                  [
+                    90.1093,
+                    91.2707
+                  ]
+                ],
+                "mean_latency_proxy": 35.001988,
+                "mean_tension": 1.076285
+              }
+            },
+            "scenario": "shifting",
+            "seed": 4,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 4
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.291563,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    27.458,
+                    29.8357
+                  ],
+                  [
+                    80.9039,
+                    33.849
+                  ],
+                  [
+                    29.798,
+                    83.4465
+                  ],
+                  [
+                    65.5801,
+                    74.3125
+                  ]
+                ],
+                "mean_latency_proxy": 61.923125,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 38.527818,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 22.527818
+                },
+                "coverage": 0.65525,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    38.3225,
+                    44.4117
+                  ],
+                  [
+                    82.6253,
+                    45.8488
+                  ],
+                  [
+                    44.989,
+                    87.4277
+                  ],
+                  [
+                    91.3736,
+                    91.8826
+                  ]
+                ],
+                "mean_latency_proxy": 41.485908,
+                "mean_tension": 1.09186
+              },
+              "kite_no_tail": {
+                "cost": 31.944332,
+                "cost_breakdown": {
+                  "relaunch": 10.0,
+                  "tail": 0.0,
+                  "upkeep": 21.944332
+                },
+                "coverage": 0.640469,
+                "crashes": 2,
+                "downtime_ticks": 24,
+                "final_positions": [
+                  [
+                    37.9061,
+                    45.0644
+                  ],
+                  [
+                    82.3393,
+                    45.9512
+                  ],
+                  [
+                    45.932,
+                    88.2465
+                  ],
+                  [
+                    90.8627,
+                    91.9297
+                  ]
+                ],
+                "mean_latency_proxy": 42.39353,
+                "mean_tension": 1.093582
+              }
+            },
+            "scenario": "shifting",
+            "seed": 5,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 5
+        }
+      ]
+    },
+    "stable": {
+      "aggregate": {
+        "fixed": {
+          "cost": 32.0,
+          "coverage": 0.8316188,
+          "crashes": 0.0,
+          "latency": 28.4396374
+        },
+        "kite": {
+          "cost": 38.7846724,
+          "coverage": 0.9399938000000001,
+          "crashes": 0.4,
+          "latency": 21.8542436
+        },
+        "kite_no_tail": {
+          "cost": 25.6945194,
+          "coverage": 0.9314062,
+          "crashes": 1.0,
+          "latency": 22.3858246
+        }
+      },
+      "runs": [
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.833125,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    17.6873,
+                    31.9487
+                  ],
+                  [
+                    80.2755,
+                    20.1014
+                  ],
+                  [
+                    24.9087,
+                    73.9898
+                  ],
+                  [
+                    78.0319,
+                    80.7745
+                  ]
+                ],
+                "mean_latency_proxy": 28.34625,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 35.948427,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 19.948427
+                },
+                "coverage": 0.933156,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    20.1245,
+                    34.9414
+                  ],
+                  [
+                    83.2,
+                    22.851
+                  ],
+                  [
+                    27.3278,
+                    77.6842
+                  ],
+                  [
+                    80.6329,
+                    83.7306
+                  ]
+                ],
+                "mean_latency_proxy": 21.979983,
+                "mean_tension": 0.839666
+              },
+              "kite_no_tail": {
+                "cost": 29.419074,
+                "cost_breakdown": {
+                  "relaunch": 10.0,
+                  "tail": 0.0,
+                  "upkeep": 19.419074
+                },
+                "coverage": 0.905125,
+                "crashes": 2,
+                "downtime_ticks": 24,
+                "final_positions": [
+                  [
+                    20.1508,
+                    35.03
+                  ],
+                  [
+                    83.2264,
+                    22.9395
+                  ],
+                  [
+                    27.3541,
+                    77.7728
+                  ],
+                  [
+                    80.6592,
+                    83.8192
+                  ]
+                ],
+                "mean_latency_proxy": 23.743338,
+                "mean_tension": 0.841052
+              }
+            },
+            "scenario": "stable",
+            "seed": 1,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 1
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.829438,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    34.1207,
+                    33.9565
+                  ],
+                  [
+                    66.131,
+                    16.6974
+                  ],
+                  [
+                    31.71,
+                    79.7194
+                  ],
+                  [
+                    78.3946,
+                    71.1627
+                  ]
+                ],
+                "mean_latency_proxy": 28.574875,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 45.98505,
+                "cost_breakdown": {
+                  "relaunch": 10.0,
+                  "tail": 15.52,
+                  "upkeep": 20.46505
+                },
+                "coverage": 0.918813,
+                "crashes": 2,
+                "downtime_ticks": 24,
+                "final_positions": [
+                  [
+                    36.313,
+                    37.4943
+                  ],
+                  [
+                    68.9246,
+                    20.3439
+                  ],
+                  [
+                    34.3279,
+                    82.7063
+                  ],
+                  [
+                    80.3934,
+                    74.8548
+                  ]
+                ],
+                "mean_latency_proxy": 23.244734,
+                "mean_tension": 0.869436
+              },
+              "kite_no_tail": {
+                "cost": 35.063638,
+                "cost_breakdown": {
+                  "relaunch": 15.0,
+                  "tail": 0.0,
+                  "upkeep": 20.063638
+                },
+                "coverage": 0.903969,
+                "crashes": 3,
+                "downtime_ticks": 36,
+                "final_positions": [
+                  [
+                    36.3393,
+                    37.5829
+                  ],
+                  [
+                    68.9509,
+                    20.4325
+                  ],
+                  [
+                    34.3542,
+                    82.7949
+                  ],
+                  [
+                    80.4197,
+                    74.9434
+                  ]
+                ],
+                "mean_latency_proxy": 24.134957,
+                "mean_tension": 0.867923
+              }
+            },
+            "scenario": "stable",
+            "seed": 2,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 2
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.835406,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    19.7593,
+                    25.8846
+                  ],
+                  [
+                    72.3991,
+                    27.0784
+                  ],
+                  [
+                    27.5144,
+                    66.3106
+                  ],
+                  [
+                    65.2634,
+                    81.7494
+                  ]
+                ],
+                "mean_latency_proxy": 28.204812,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 36.919063,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 20.919063
+                },
+                "coverage": 0.944531,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    22.0396,
+                    28.6841
+                  ],
+                  [
+                    75.1016,
+                    31.0069
+                  ],
+                  [
+                    29.5553,
+                    69.7851
+                  ],
+                  [
+                    67.9974,
+                    85.6568
+                  ]
+                ],
+                "mean_latency_proxy": 21.607297,
+                "mean_tension": 0.865354
+              },
+              "kite_no_tail": {
+                "cost": 20.919063,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 20.919063
+                },
+                "coverage": 0.944406,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    22.0659,
+                    28.7727
+                  ],
+                  [
+                    75.1279,
+                    31.0954
+                  ],
+                  [
+                    29.5816,
+                    69.8736
+                  ],
+                  [
+                    68.0237,
+                    85.7454
+                  ]
+                ],
+                "mean_latency_proxy": 21.615567,
+                "mean_tension": 0.865354
+              }
+            },
+            "scenario": "stable",
+            "seed": 3,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 3
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.825813,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    19.721,
+                    17.0633
+                  ],
+                  [
+                    72.9212,
+                    18.0994
+                  ],
+                  [
+                    16.3303,
+                    73.0318
+                  ],
+                  [
+                    83.3591,
+                    81.009
+                  ]
+                ],
+                "mean_latency_proxy": 28.799625,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 36.172906,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 20.172906
+                },
+                "coverage": 0.940594,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    22.6203,
+                    21.052
+                  ],
+                  [
+                    75.9351,
+                    22.5802
+                  ],
+                  [
+                    19.5095,
+                    76.0553
+                  ],
+                  [
+                    85.7407,
+                    84.3233
+                  ]
+                ],
+                "mean_latency_proxy": 21.564308,
+                "mean_tension": 0.843943
+              },
+              "kite_no_tail": {
+                "cost": 20.172906,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 20.172906
+                },
+                "coverage": 0.940719,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    22.6466,
+                    21.1405
+                  ],
+                  [
+                    75.9614,
+                    22.6688
+                  ],
+                  [
+                    19.5359,
+                    76.1439
+                  ],
+                  [
+                    85.767,
+                    84.4118
+                  ]
+                ],
+                "mean_latency_proxy": 21.556384,
+                "mean_tension": 0.843943
+              }
+            },
+            "scenario": "stable",
+            "seed": 4,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 4
+        },
+        {
+          "result": {
+            "label": "simulation",
+            "policies": {
+              "fixed": {
+                "cost": 32.0,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 32.0
+                },
+                "coverage": 0.834312,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    27.458,
+                    29.8357
+                  ],
+                  [
+                    80.9039,
+                    33.849
+                  ],
+                  [
+                    29.798,
+                    83.4465
+                  ],
+                  [
+                    65.5801,
+                    74.3125
+                  ]
+                ],
+                "mean_latency_proxy": 28.272625,
+                "mean_tension": 0.0
+              },
+              "kite": {
+                "cost": 38.897916,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 16.0,
+                  "upkeep": 22.897916
+                },
+                "coverage": 0.962875,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    30.0271,
+                    32.9329
+                  ],
+                  [
+                    83.4659,
+                    37.1119
+                  ],
+                  [
+                    31.3291,
+                    87.0779
+                  ],
+                  [
+                    68.316,
+                    77.9976
+                  ]
+                ],
+                "mean_latency_proxy": 20.874896,
+                "mean_tension": 0.897027
+              },
+              "kite_no_tail": {
+                "cost": 22.897916,
+                "cost_breakdown": {
+                  "relaunch": 0.0,
+                  "tail": 0.0,
+                  "upkeep": 22.897916
+                },
+                "coverage": 0.962812,
+                "crashes": 0,
+                "downtime_ticks": 0,
+                "final_positions": [
+                  [
+                    30.0534,
+                    33.0214
+                  ],
+                  [
+                    83.4922,
+                    37.2005
+                  ],
+                  [
+                    31.3554,
+                    87.1664
+                  ],
+                  [
+                    68.3423,
+                    78.0862
+                  ]
+                ],
+                "mean_latency_proxy": 20.878877,
+                "mean_tension": 0.897027
+              }
+            },
+            "scenario": "stable",
+            "seed": 5,
+            "simulation": true,
+            "ticks": 200
+          },
+          "seed": 5
+        }
+      ]
+    }
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "simulation": true,
+  "ticks": 200
+}
